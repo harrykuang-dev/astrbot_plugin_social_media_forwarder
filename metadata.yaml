@@ -1,0 +1,9 @@
+name: astrbot_plugin_social_media_forwarder
+display_name: 社群媒體轉發
+desc: 在 QQ 私聊貼連結或在群聊 @ Bot 時轉發公開 X、Instagram、Threads 媒體。
+version: "1.0.0"
+author: harrykuang-dev
+repo: https://github.com/harrykuang-dev/astrbot_plugin_social_media_forwarder
+support_platforms:
+  - aiocqhttp
+astrbot_version: ">=4.29.1,<5"
